@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">IDEA UNLOCK</string>
+    <string name="brand_philosophy">Every big opportunity starts with an idea. Discover it. Understand it. Build it.</string>
+    <string name="hero_headline">Discover Ideas. Unlock Opportunities.</string>
+    <string name="hero_subheadline">Explore vetted business models, AI insights, Reel scripts, and step-by-step startup roadmaps built for modern founders.</string>
+    <string name="demo_mode_badge">Local Demo Mode</string>
+    <string name="demo_mode_notice">Running in Local Demo Mode (device-only SQLite storage). Connect Firebase in AI Studio to enable cloud Firestore sync, Google Sign-In, and live Gemini AI.</string>
+    <string name="ai_setup_notice">AI Demo Preview: Live Gemini AI requires enabling Firebase AI Logic. Output shown below is a clearly labeled structured preview template.</string>
+    <string name="submission_privacy_notice">Privacy Notice: Your idea submission is reviewed solely for exploration, feedback, and guidance. Private submissions are never automatically published without your explicit permission.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_submit">Submit Idea</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_explore_opportunities">Explore New Opportunities</string>
+    <string name="action_submit_idea">Submit Your Idea</string>
+    <string name="cd_brand_logo">IDEA UNLOCK brand logo</string>
+    <string name="cd_search">Global Search</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_bookmark">Toggle bookmark</string>
+    <string name="cd_share">Share opportunity</string>
+    <string name="cd_back">Navigate back</string>
+</resources>

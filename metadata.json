@@ -1,0 +1,6 @@
+{
+  "name": "IDEA UNLOCK",
+  "description": "Startup and business opportunity discovery platform with AI Idea Analyzer, Reel Content Studio, Growth Roadmap, Technology Explorer, and Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
